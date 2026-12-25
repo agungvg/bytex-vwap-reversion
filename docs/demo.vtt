@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.640
+Mean reversion dies in trends. This BYTEX strategy buys dips below VWAP only when the market is actually ranging.
+
+00:00:13.640 --> 00:00:34.021
+Three conditions, same 1-minute bar: stretch > 0.35% below VWAP, ADX < 25 (ranging), RSI < 35 (oversold).
+
+00:00:34.021 --> 00:00:49.017
+The gate on the demo page: 0.42% stretch, ADX 18, RSI 29 — all pass. ADX above 25 closes the gate.
+
+00:00:49.017 --> 00:01:01.614
+Exits: target = VWAP line · stop = 1.5×ATR · time stop = 120 bars.
+
+00:01:01.614 --> 00:01:33.640
+Real run: 100,000 → 99,195.66 USDT (−0.80%), 14 closed, 35.7% win rate, fees 696.80. A random walk has no mean to revert to.
+
+00:01:33.640 --> 00:01:46.466
+Same gate as CLI + MCP tool (12 tests): stretch / ADX / RSI in, BUY or NO_TRADE out.
+
+00:01:46.466 --> 00:02:01.797
+No alpha claim — regime gate, risk exits, reproducible report. github.com/agungvg/bytex-vwap-reversion
+

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="BYTEX trading engine coin logo">
+  <defs>
+    <radialGradient id="rim" cx="38%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#f2d488"/><stop offset="55%" stop-color="#c99b3f"/>
+      <stop offset="100%" stop-color="#8a6414"/>
+    </radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101826"/><stop offset="100%" stop-color="#1a2740"/>
+    </linearGradient>
+    <path id="arcTop" d="M 96,256 A 160,160 0 0 1 416,256"/>
+    <path id="arcBot" d="M 104,256 A 152,152 0 0 0 408,256"/>
+    <clipPath id="fieldClip"><circle cx="256" cy="256" r="214"/></clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="250" fill="url(#rim)"/>
+  <circle cx="256" cy="256" r="250" fill="none" stroke="#6e4c12" stroke-width="3"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#ffe296" stroke-width="3"/>
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#7a5414" stroke-width="5"/>
+  <circle cx="256" cy="256" r="214" fill="url(#field)"/>
+  <g clip-path="url(#fieldClip)">
+    <g stroke="#7896be" stroke-opacity=".22" stroke-width="1.5">
+      <path d="M116 116v280M176 116v280M236 116v280M296 116v280M356 116v280M416 116v280"/>
+      <path d="M76 156h360M76 216h360M76 276h360M76 336h360"/>
+    </g>
+    <!-- candlesticks -->
+    <g stroke-width="5">
+      <path d="M126 300v86" stroke="#e85454"/><rect x="110" y="316" width="32" height="52" rx="5" fill="#e85454"/>
+      <path d="M180 262v92" stroke="#2ecc96"/><rect x="164" y="280" width="32" height="56" rx="5" fill="#2ecc96"/>
+      <path d="M234 222v92" stroke="#2ecc96"/><rect x="218" y="240" width="32" height="56" rx="5" fill="#2ecc96"/>
+      <path d="M288 240v90" stroke="#e85454"/><rect x="272" y="256" width="32" height="56" rx="5" fill="#e85454"/>
+      <path d="M342 178v94" stroke="#2ecc96"/><rect x="326" y="196" width="32" height="58" rx="5" fill="#2ecc96"/>
+      <path d="M396 130v96" stroke="#2ecc96"/><rect x="380" y="148" width="32" height="60" rx="5" fill="#2ecc96"/>
+    </g>
+    <!-- EMA lines: slow teal, fast gold, crossover marker -->
+    <path d="M84 344 C170 330 230 300 300 256 C350 224 396 196 436 176" fill="none" stroke="#40becd" stroke-width="9" stroke-linecap="round"/>
+    <path d="M84 378 C160 356 214 312 268 258 C326 200 386 158 438 128" fill="none" stroke="#f5c554" stroke-width="10" stroke-linecap="round"/>
+    <path d="M438 128 l-34 2 16 30z" fill="#f5c554"/>
+    <circle cx="232" cy="292" r="13" fill="#f5c554" stroke="#0a0e16" stroke-width="4"/>
+    <circle cx="232" cy="292" r="4.5" fill="#0a0e16"/>
+  </g>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#d8b25c" stroke-width="2.5"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#d8b25c" stroke-opacity=".45" stroke-width="1.5"/>
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="42" letter-spacing="10" fill="#f5d682">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">BYTEX</textPath>
+  </text>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="7" fill="#c8d6e8">
+    <textPath href="#arcBot" startOffset="50%" text-anchor="middle">TRADING ENGINE</textPath>
+  </text>
+  <path d="M62 256 l9-13 9 13-9 13zM432 256 l9-13 9 13-9 13z" fill="#f5c554"/>
+</svg>
